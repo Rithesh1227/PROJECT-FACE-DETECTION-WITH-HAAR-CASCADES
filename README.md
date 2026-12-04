@@ -281,24 +281,26 @@ plt.axis("off")
 plt.show()
 
 ## Output
+
 I) Input Image
+
 <img width="273" height="434" alt="download" src="https://github.com/user-attachments/assets/afbf9d95-cc87-4187-a382-ce06f27b5926" />
 
-
 II) ROI Segmentation Using Bitwise AND
-<img width="227" height="410" alt="download" src="https://github.com/user-attachments/assets/c4461b9a-0d1c-4763-9abc-2d6774054542" />
 
+<img width="227" height="410" alt="download" src="https://github.com/user-attachments/assets/c4461b9a-0d1c-4763-9abc-2d6774054542" />
 
 III) Handwriting Detection
 
 <img width="515" height="254" alt="download" src="https://github.com/user-attachments/assets/d5ab4fc6-a2a3-4404-b0cd-856c37a651e5" />
 
 IV) Canny Edge Detection
+
 <img width="515" height="254" alt="download" src="https://github.com/user-attachments/assets/66ada2d7-d3f6-4e79-be28-8987bc40daac" />
 
 V) Object Detection Using MobileNet-SSD
-<img width="389" height="410" alt="download" src="https://github.com/user-attachments/assets/7e9d8b25-9183-4e4d-86d2-48553deccc46" />
 
+<img width="389" height="410" alt="download" src="https://github.com/user-attachments/assets/7e9d8b25-9183-4e4d-86d2-48553deccc46" />
 
 ## Result
 Thus, the image processing and object detection experiments were implemented using Python and OpenCV. ROI Segmentation was performed using the Bitwise AND operation, handwriting regions were identified using contour detection, and objects were detected with class labels using the pretrained MobileNet-SSD model.
